@@ -1,16 +1,22 @@
 # Hardware
 
 ## CPU
-**no idea**
+**N/A**
 
-x cores, x threads, x boost, x.x GHz
+Has x cores, x threads, x boost, x.x GHz
+
+
+## Motherboard
+**N/A**
+
+I chose this one specifically to avoid having to resort to the ACS override patch found in `linux-vfio`.
 
 ## GPU 1
-**idk something AMD probably**
+**N/A, most likely 6800XT or 6700XT**
 
-Used for pass-through to a VM.
+Used for pass-through to a VM for gaming or other purposes.
 
 ## GPU 2
-**idk something AMD probably**
+**N/A, will be AMD.**
 
-Used on host system.
+Used on the host portion of Kairos. Allows us to use AMDGPU drivers, which is most useful for general Linux support as well as Wayland.
