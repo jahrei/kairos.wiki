@@ -11,7 +11,7 @@ See insert hardware page here.
 ## Installations
 
 ### "fourdimensions" (Windows 10)
-Codename "fourdimensions" is a GPU-passthrough VM primarily to perform operations such as running Windows-specific programs or games that would otherwise outright not run on Linux or have a poor/unusable experience on Linux. 
+Codename `fourdimensions` is a GPU-passthrough VM primarily to perform operations such as running Windows-specific programs or games that would otherwise outright not run on Linux or have a poor/unusable experience on Linux. 
 
 ### No name (macOS)
-This is a GPU-passthrough VM primarily to give me the macOS desktop experience. It does not have a name yet, as it is not even possible yet due to not having a specific GPU by a specific vendor.
+This is a GPU-passthrough VM primarily to give me the macOS desktop experience. It does not have a name yet; it is not even possible yet due to not having a required GPU by a specific vendor.
