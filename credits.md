@@ -1,0 +1,1 @@
+[JetBrains Mono](https://www.jetbrains.com/lp/mono/) font used in banner graphic. [SIL Open Font License 1.1](https://github.com/JetBrains/JetBrainsMono/blob/master/OFL.txt)
