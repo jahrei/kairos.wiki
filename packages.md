@@ -6,20 +6,24 @@ I try to keep a conscious effort to use mostly free and open sourced software (F
 ## home
 
 ### Base install
-* [Gentoo Linux](https://www.gentoo.org/) - Linux kernel to power all of these programs and packages. Not an OS but close enough.
+* [Gentoo Linux](https://www.gentoo.org/) - Linux kernel to power all of these programs and packages. Not an OS but close enough. Portage is the package manager.
 * Wayland - A protocol for displaying graphics to succeed Xorg.
-* Sway - DE environment for Wayland.
+* Sway - Tiling DE environment for Wayland.
 
 ### Programs
-* terminal
+* terminal emulator
 * [Firefox](https://www.mozilla.org/en-US/firefox/new/) - Web browser. `MPL 2.0`
 * [Discord](https://discord.com/) - Text and voice chat app. `Proprietary`
+* OBS Studio - Screen recorder software
+* Flameshot - Screenshot software
 
 
 ## aesthetics
 
 * [Waybar](https://github.com/Alexays/Waybar) - Wayland bar for Sway. `MIT`
-
+* 
+* dunst - Notification daemon and display.
+* login manager
 
 ## dev
 
