@@ -8,3 +8,8 @@ I do not consider myself a developer in the slightest; I'm just someone who know
 
 * neovim
 
+
+* JetBrains Suite:
+    * PyCharm
+    * CLion
+    * WebStorm
